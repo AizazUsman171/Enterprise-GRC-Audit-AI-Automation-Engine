@@ -1,0 +1,88 @@
+{
+    "Company Info": {
+        "Company ID": "182",
+        "Assetname": "djvkncvjkjsHVkkvkjK",
+        "Asset Value": "€35,057.00"
+        
+    },
+    "Company Qualitative Risk Criteria Acceptance": {
+        "0% - 2%": "Accepted",
+        "2% - 3%": "Tolerated",
+        "3% - 5%": "Reject"
+    },
+    "Company Quantitative Risk Criteria (Business Impact)": {
+        "€1000000": "Very Low",
+        "€1000000 - €2000000": "Low",
+        "€2000000 - €3000000": "Medium",
+        "€3000000 - €4000000": "High",
+        "€4000000+": "Very High"
+    },
+    "Quantitative": [
+        {
+            "Threat Agent": "CT.0.80 Ransomware",
+            "Exposure Factor (EF) %": 70,
+            "Single Loss Expectancy (SLE)": 24539,
+            "Annual Rate of Occurrence (ARO)": 1,
+            "Unit Per Frequency (UF)": "10 Months",
+            "Total Unit Per Frequency (UF Total)": 1.20,
+            "Annualized Loss Expectancy (ALE)": 29447
+        },
+        {
+            "Threat Agent": "CT.0.77 Phishing",
+            "Exposure Factor (EF) %": 628,
+            "Single Loss Expectancy (SLE)": 220157,
+            "Annual Rate of Occurrence (ARO)": 2,
+            "Unit Per Frequency (UF)": "1 Months",
+            "Total Unit Per Frequency (UF Total)": 24.00,
+            "Annualized Loss Expectancy (ALE)": 5283791
+        },
+        {
+            "Threat Agent": "CT.0.104 Deepfake \/ misinformation attacks",
+            "Exposure Factor (EF) %": 15,
+            "Single Loss Expectancy (SLE)": 5258,
+            "Annual Rate of Occurrence (ARO)": 10,
+            "Unit Per Frequency (UF)": "1 Years",
+            "Total Unit Per Frequency (UF Total)": 10.00,
+            "Annualized Loss Expectancy (ALE)": 52585
+        }
+    ],
+    "Information Security Cost Benefit Analysis": [
+        {
+            "Total Single Loss Expectancy (SLE)": 5365824,
+            "Insurance Contribution": 1000,
+            "Deductible": 1000,
+            "Mitigation Budget": 5000000,
+            "Control Gap": -5000000,
+            "Annual Cost of Safeguard (ACS)": "€4,999.00",
+            "Annualized Loss Expectancy (ALE) After Safeguard": 5000000,
+            "Value of Safeguard": 2807739,
+            "Safeguard Total": 61825267
+        }
+    ],
+    "Qualitative": [
+        {
+            "Threat": "CT.0.80 Ransomware",
+            "Vulnerability": "CV.0.73 Too much power in one person",
+            "Impact(1-5)": 2,
+            "Likelihood(1-5)": 6,
+            "Controllability(1-5)": 1,
+            "Risk": "12%"
+        },
+        {
+            "Threat": "CT.0.77 Phishing",
+            "Vulnerability": "CV.0.78 Unmotivated employees",
+            "Impact(1-5)": 2,
+            "Likelihood(1-5)": 2,
+            "Controllability(1-5)": 1,
+            "Risk": "4%"
+        },
+        {
+            "Threat": "CT.0.104 Deepfake \/ misinformation attacks",
+            "Vulnerability": "CV.0.15 Lack of Security Awareness",
+            "Impact(1-5)": 0,
+            "Likelihood(1-5)": 0,
+            "Controllability(1-5)": 0,
+            "Risk": "3%"
+        }
+    ]
+}
