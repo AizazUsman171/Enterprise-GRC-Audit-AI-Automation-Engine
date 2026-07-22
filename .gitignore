@@ -1,0 +1,39 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment & Credentials
+.env
+.env.local
+.env.*.local
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Generated Audit Reports & Decoded Files
+reports/
+decoded_files/
+response.json
+test_data*.json
+
+# Testing, Debug, Backup & Scratch Files
+test_*.py
+test-*.py
+debug_*.py
+decode-*.py
+upd*.py
+backup
+backup.py
+
+# Log files
+*.log
+
+# IDE & OS configuration
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
